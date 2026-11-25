@@ -1,5 +1,5 @@
-const SUPABASE_URL = 'https://toguppkilzejlrndegpu.supabase.co'
-const SUPABASE_ANON_KEY = 'sb_publishable_vh9d9mH5niRIR4VdtMYA6A_3G7lMcyg'
+const SUPABASE_URL = ''
+const SUPABASE_ANON_KEY = ''
 
 const { createClient } = supabase
 const supabaseClient = createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
