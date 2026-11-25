@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+
+/* body {
+  --font-changa: "Changa One", sans-serif;
+  font-family: var(--font-changa)!important;
+} */
+
+@theme {
+  --font-heading: "Changa One", sans-cursive;
+  --font-body: "Trebuchet MS", Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6, nav a {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .active {
+    @apply !text-cyan-600;
+  }
+  footer .active {
+    color: var(--color-pink-300) !important;
+  }
+
+  .read-more {
+    @apply !text-cyan-600 underline text-sm;
+  }
+
+}
+.read-more {
+  @apply !text-cyan-600 underline text-sm;
+}
